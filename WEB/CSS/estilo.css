@@ -1,0 +1,20 @@
+body{
+     background-color:#85AEDB;
+}
+h1{
+   font-family: georgia;
+   front-size: 45px;
+}
+#pepe{
+      width: 240px;
+      height: 220px;
+      border-radius: 50%;
+      border: 8px solid #ff000;
+}
+
+#negro{
+     width: 240px;
+     height: 220px;
+     border-radius: 50%
+     border: 10px solid #ff000;
+}
