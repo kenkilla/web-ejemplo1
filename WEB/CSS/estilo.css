@@ -2,9 +2,22 @@ body{
      background-color:#85AEDB;
 }
 h1{
+   
    font-family: georgia;
    front-size: 45px;
+   color:pink;
+   text-align: center; 
 }
+p{
+ text-align:center;
+}
+
+
+img{
+    display: block;
+    margin: 0 auto;
+}
+
 #pepe{
       width: 240px;
       height: 220px;
@@ -18,3 +31,26 @@ h1{
      border-radius: 50%
      border: 10px solid #ff000;
 }
+
+
+button{
+      display: block;
+      margin: 0 auto;
+      color:red;
+      background-color:purple;
+      padding: 15px 32px
+}
+#negro:hover {
+  box-shadow: 0 0 2px 1px blue;
+  transform: scale(1.5);
+}
+button:hover{
+  background-color:blue;
+}
+
+#pepe:hover {
+  box-shadow: 0 0 2px 1px blue;
+  transform: scale(1.5);
+
+
+
